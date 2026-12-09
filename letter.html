@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Write a Letter · A Brief Lightness</title>
+<meta name="description" content="Write a letter to the Earth — it will be saved as a plain text file on your own computer.">
+<link rel="icon" href="assets/svg/bird.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/base.css">
+</head>
+<body class="letter-page">
+
+<header class="nav">
+  <a class="nav__brand serif" href="index.html">a brief lightness</a>
+  <nav class="nav__links">
+    <a class="nav__link" href="map.html">Map</a>
+    <a class="nav__link" href="letter.html" aria-current="page">Letter</a>
+    <a class="nav__link" href="about.html">About</a>
+  </nav>
+</header>
+
+<main class="letter-wrap">
+  <div class="letter-intro">
+    <div class="kicker">A letter from you</div>
+    <h1 class="letter-title">Write a letter<br><em>to the Earth.</em></h1>
+    <p class="letter-lead">What would you like to tell the planet? A thank-you, a wish, a memory, or a promise. Leave a few words here and let them become part of this collection.</p>
+  </div>
+
+  <form class="sheet" id="letterForm" novalidate>
+    <div class="sheet__kicker kicker">A letter from you</div>
+
+    <div class="field">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" autocomplete="name">
+      <div class="err" id="nameErr">Please write your name.</div>
+    </div>
+
+    <div class="field">
+      <label for="title">A small title <span style="opacity:.55">(optional)</span></label>
+      <input id="title" name="title" type="text">
+    </div>
+
+    <div class="field">
+      <label for="body">Your letter</label>
+      <textarea id="body" name="body" maxlength="4000"></textarea>
+      <div class="err" id="bodyErr">Please leave a few words.</div>
+    </div>
+
+    <div class="sheet__foot">
+      <button class="btn" type="submit" id="sendBtn">
+        Send your letter <span class="arr">&#8594;</span>
+      </button>
+    </div>
+    <div class="saved" id="saved" role="status" aria-live="polite"></div>
+  </form>
+</main>
+
+<script src="assets/js/postcard.js"></script>
+<script src="assets/js/letter.js"></script>
+</body>
+</html>
